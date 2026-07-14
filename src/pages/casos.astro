@@ -1,0 +1,17 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { publicationCases as cases } from "../data/content";
+---
+
+<BaseLayout title="Casos" description="Experiencia aplicada en evaluación docente, programas regionales, formulación de proyectos y analítica institucional.">
+  <section class="page-hero"><div class="container"><h1>Experiencia aplicada a problemas institucionales reales.</h1><p>Casos presentados de forma breve y anonimizada para proteger información sensible, sin perder el problema, la intervención ni el resultado.</p></div></section>
+  <div class="container">
+    {cases.map((item) => (
+      <article class="case-detail" id={item.slug}>
+        <div class="case-detail-meta"><span>{item.sector}</span><strong>{item.scope}</strong><p>Caso {item.confidentiality}{!item.authorized && " · publicación pendiente"}</p></div>
+        <div><h2>{item.title}</h2><div class="case-story"><div><h3>Problema</h3><p>{item.problem}</p></div><div><h3>Intervención</h3><p>{item.intervention}</p></div><div><h3>Resultado</h3><p>{item.result}</p></div></div></div>
+      </article>
+    ))}
+  </div>
+  <section class="section--navy"><div class="container cta-band"><h2>¿Tu institución enfrenta un desafío parecido?</h2><div><p>Una primera conversación permite saber si Sintagma puede ayudar y cuál sería el alcance apropiado.</p><a class="button button--light" href="/contacto">Solicitar reunión</a></div></div></section>
+</BaseLayout>

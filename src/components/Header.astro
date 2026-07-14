@@ -1,0 +1,32 @@
+---
+import { navigation } from "../data/site";
+interface Props { dark?: boolean }
+const { dark = true } = Astro.props;
+const path = Astro.url.pathname;
+---
+
+<header class:list={["site-header", dark ? "site-header--dark" : "site-header--light"]}>
+  <div class="container header-inner">
+    <a class="brand-link" href="/" aria-label="Sintagma, inicio">
+      <span class="brand-crop" aria-hidden="true"></span>
+    </a>
+    <button
+      class="menu-button"
+      type="button"
+      aria-label="Abrir navegación"
+      aria-expanded="false"
+      aria-controls="site-navigation"
+      data-menu-button
+    >
+      <span></span><span></span>
+    </button>
+    <nav id="site-navigation" class="site-navigation" aria-label="Principal" data-menu>
+      {navigation.map((item) => (
+        <a href={item.href} aria-current={path.startsWith(item.href) ? "page" : undefined}>
+          {item.label}
+        </a>
+      ))}
+      <a class="button button--header" href="/contacto">Solicitar reunión</a>
+    </nav>
+  </div>
+</header>

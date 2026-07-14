@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { services } from "../data/content";
+---
+
+<BaseLayout title="Servicios" description="Investigación y analítica institucional, evaluación, monitoreo, desempeño social y participación para instituciones de Chile y Latinoamérica.">
+  <section class="page-hero"><div class="container"><h1>Servicios que convierten evidencia en capacidad institucional.</h1><p>Diseñamos investigaciones, evaluaciones y procesos participativos que responden a decisiones concretas.</p></div></section>
+  <div class="container">
+    {services.map((service) => (
+      <section class="service-detail" id={service.slug}>
+        <div class="service-detail-index">{service.index}</div>
+        <div>
+          <h2>{service.name}</h2>
+          <p class="service-detail-lead">{service.problem}</p>
+          <div class="detail-columns">
+            <div><h3>Resultados buscados</h3><ul>{service.results.map((item) => <li>{item}</li>)}</ul></div>
+            <div><h3>Entregables frecuentes</h3><ul>{service.deliverables.map((item) => <li>{item}</li>)}</ul></div>
+            <div><h3>Para quién</h3><p>{service.idealFor}</p><p><strong>Duración:</strong> {service.duration}</p><a class="button button--text" href="/contacto">{service.cta}</a></div>
+          </div>
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

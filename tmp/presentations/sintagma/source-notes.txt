@@ -1,0 +1,6 @@
+Fuentes del contenido:
+- Solicitud y plan aprobados por el usuario en esta tarea.
+- CV Alvaro Zapata CV 2015-05-27.docx, suministrado por el usuario.
+- Isotipo-Sintagma.svg, Logo-Sintagma.svg y og-image.png, suministrados por el usuario.
+
+Las cifras de casos son datos aportados por el usuario y deben validarse antes de difusión externa.

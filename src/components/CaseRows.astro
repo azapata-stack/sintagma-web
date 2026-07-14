@@ -1,0 +1,22 @@
+---
+import { publicationCases as cases } from "../data/content";
+interface Props { limit?: number }
+const { limit = cases.length } = Astro.props;
+---
+
+<div class="case-rows">
+  {cases.slice(0, limit).map((item) => (
+    <article class="case-row">
+      <div class="case-sector">{item.sector}</div>
+      <h3>{item.title}</h3>
+      <div>
+        <strong>{item.scope}</strong>
+        <p>{item.result}</p>
+      </div>
+      <a href={`/casos#${item.slug}`} aria-label={`Ver caso: ${item.title}`}>
+        Ver caso
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </a>
+    </article>
+  ))}
+</div>

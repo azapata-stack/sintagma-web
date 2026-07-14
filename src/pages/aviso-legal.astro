@@ -1,0 +1,5 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+---
+<BaseLayout title="Aviso legal"><section class="section"><article class="container prose"><h1>Aviso legal</h1><p>Este sitio presenta servicios de consultoría especializada de Sintagma. La información es general y no constituye asesoría jurídica, tributaria, financiera ni una propuesta contractual.</p><h2>Alcances y contratación</h2><p>Los plazos publicados son referenciales. Toda contratación requiere una propuesta que confirme alcance, responsabilidades, entregables, calendario, precio e impuestos.</p><h2>Casos y propiedad intelectual</h2><p>Los casos pueden estar anonimizados para proteger información confidencial. Los textos, identidad y materiales del sitio pertenecen a sus respectivos titulares y no pueden reutilizarse sin autorización.</p><h2>Contacto</h2><p>Consultas: <a href={`mailto:${site.email}`}>{site.email}</a>. Los datos legales completos deberán incorporarse y validarse antes del lanzamiento público.</p></article></section></BaseLayout>

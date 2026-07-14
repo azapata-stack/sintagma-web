@@ -1,0 +1,24 @@
+---
+import { navigation, site } from "../data/site";
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="footer-logo" href="/" aria-label="Sintagma, inicio"><span class="brand-crop" aria-hidden="true"></span></a>
+      <p>Investigación y analítica · Evaluación · Participación</p>
+    </div>
+    <nav aria-label="Pie de página">
+      {navigation.map((item) => <a href={item.href}>{item.label}</a>)}
+    </nav>
+    <div class="footer-contact">
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+      <span>{site.region}</span>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {year} Sintagma</span>
+    <div><a href="/privacidad">Privacidad</a><a href="/aviso-legal">Aviso legal</a></div>
+  </div>
+</footer>

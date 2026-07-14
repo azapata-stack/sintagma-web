@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { site } from "../data/site";
+---
+
+<BaseLayout title="Contacto" description="Solicita una reunión diagnóstica de 30 minutos con Sintagma.">
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-copy">
+        <h1>Conversemos sobre el problema que necesitas resolver.</h1>
+        <p>Cuéntanos brevemente tu institución, el desafío y el plazo esperado. Te responderemos para coordinar una reunión diagnóstica de 30 minutos.</p>
+        <div class="contact-note"><strong>También puedes escribir a</strong><a href={`mailto:${site.email}`}>{site.email}</a></div>
+      </div>
+      <form class="contact-form" name="contacto" method="POST" action="/gracias" data-netlify="true" netlify-honeypot="empresa-web" data-contact-form novalidate>
+        <input type="hidden" name="form-name" value="contacto" />
+        <div class="field" hidden><label>Empresa web<input name="empresa-web" autocomplete="off" tabindex="-1" /></label></div>
+        <div class="field"><label for="name">Nombre</label><input id="name" name="name" autocomplete="name" required minlength="2" /><small data-error-for="name"></small></div>
+        <div class="field"><label for="institution">Institución</label><input id="institution" name="institution" autocomplete="organization" required minlength="2" /><small data-error-for="institution"></small></div>
+        <div class="field"><label for="email">Correo institucional</label><input id="email" name="email" type="email" autocomplete="email" required /><small data-error-for="email"></small></div>
+        <div class="field"><label for="country">País</label><select id="country" name="country" required><option value="">Seleccionar</option><option>Chile</option><option>Argentina</option><option>Bolivia</option><option>Brasil</option><option>Colombia</option><option>Costa Rica</option><option>Ecuador</option><option>México</option><option>Paraguay</option><option>Perú</option><option>Uruguay</option><option>Otro país de Latinoamérica</option></select><small data-error-for="country"></small></div>
+        <div class="field field--full"><label for="challenge">¿Qué necesitas resolver?</label><textarea id="challenge" name="challenge" required minlength="30" maxlength="1500"></textarea><small>Incluye la decisión pendiente, las fuentes disponibles y los actores involucrados.</small><small data-error-for="challenge"></small></div>
+        <div class="field field--full"><label for="timeline">Plazo esperado</label><select id="timeline" name="timeline" required><option value="">Seleccionar</option><option>Durante el próximo mes</option><option>En 2 a 3 meses</option><option>En 4 a 6 meses</option><option>Más adelante / por definir</option></select><small data-error-for="timeline"></small></div>
+        <label class="checkbox-field"><input type="checkbox" name="consent" required /><span>Acepto que Sintagma use estos datos para responder mi solicitud, de acuerdo con la <a href="/privacidad">política de privacidad</a>.</span></label>
+        <div class="form-actions"><button class="button button--navy" type="submit">Enviar solicitud</button><span class="form-status" role="status" aria-live="polite"></span></div>
+      </form>
+    </div>
+  </section>
+  <script>
+    const form = document.querySelector("[data-contact-form]");
+    if (form instanceof HTMLFormElement) {
+      const status = form.querySelector(".form-status");
+      let submitting = false;
+      const messages = { valueMissing: "Este campo es obligatorio.", typeMismatch: "Ingresa un correo válido.", tooShort: "Agrega un poco más de información." };
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        form.querySelectorAll("[data-error-for]").forEach((node) => node.textContent = "");
+        const invalid = [...form.elements].find((element) => element instanceof HTMLInputElement || element instanceof HTMLSelectElement || element instanceof HTMLTextAreaElement ? !element.checkValidity() : false);
+        if (invalid instanceof HTMLInputElement || invalid instanceof HTMLSelectElement || invalid instanceof HTMLTextAreaElement) {
+          const message = invalid.validity.valueMissing ? messages.valueMissing : invalid.validity.typeMismatch ? messages.typeMismatch : invalid.validity.tooShort ? messages.tooShort : "Revisa este campo.";
+          const target = form.querySelector(`[data-error-for="${invalid.name}"]`);
+          if (target) target.textContent = message;
+          invalid.focus();
+          if (status) { status.textContent = "Revisa los campos indicados."; status.setAttribute("data-error", ""); }
+          return;
+        }
+        if (submitting) return;
+        submitting = true;
+        const submit = form.querySelector("button[type='submit']");
+        if (submit instanceof HTMLButtonElement) { submit.disabled = true; submit.textContent = "Enviando…"; }
+        if (status) { status.textContent = "Enviando solicitud…"; status.removeAttribute("data-error"); }
+        try {
+          const body = new URLSearchParams();
+          new FormData(form).forEach((value, key) => body.append(key, String(value)));
+          const response = await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body });
+          if (!response.ok) throw new Error(`Netlify Forms respondió ${response.status}`);
+          window.dispatchEvent(new CustomEvent("sintagma:conversion", { detail: { type: "contact_form_submit" } }));
+          window.location.assign(form.action);
+        } catch {
+          submitting = false;
+          if (submit instanceof HTMLButtonElement) { submit.disabled = false; submit.textContent = "Enviar solicitud"; }
+          if (status) { status.textContent = "No pudimos enviar la solicitud. Revisa tu conexión o escríbenos por correo."; status.setAttribute("data-error", ""); }
+        }
+      });
+    }
+  </script>
+</BaseLayout>

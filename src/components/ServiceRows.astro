@@ -1,0 +1,18 @@
+---
+import { services } from "../data/content";
+interface Props { compact?: boolean }
+const { compact = false } = Astro.props;
+---
+
+<div class:list={["service-rows", compact && "service-rows--compact"]}>
+  {services.map((service) => (
+    <article class="service-row">
+      <span class="service-index">{service.index}</span>
+      <h3><a href={`/servicios#${service.slug}`}>{service.name}</a></h3>
+      <p>{service.results[0]}. {service.results[1]}.</p>
+      <div class="service-capabilities">
+        {service.capabilities.slice(0, 4).map((capability) => <span>{capability}</span>)}
+      </div>
+    </article>
+  ))}
+</div>

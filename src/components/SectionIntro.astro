@@ -1,0 +1,13 @@
+---
+interface Props {
+  title: string;
+  text?: string;
+  align?: "left" | "split";
+}
+const { title, text, align = "left" } = Astro.props;
+---
+
+<div class:list={["section-intro", align === "split" && "section-intro--split"]}>
+  <h2>{title}</h2>
+  {text && <p>{text}</p>}
+</div>

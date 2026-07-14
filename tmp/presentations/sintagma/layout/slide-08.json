@@ -1,0 +1,610 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/2x5lo4",
+    "id": "2x5lo4",
+    "slide": 8,
+    "layoutId": "6091d91c-dca6-414e-95aa-1cfb3c999490",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "12b05397-ee5e-4016-afbc-5916ee2f4bba",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#05162D",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "6091d91c-dca6-414e-95aa-1cfb3c999490",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "12b05397-ee5e-4016-afbc-5916ee2f4bba",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "12b05397-ee5e-4016-afbc-5916ee2f4bba",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/up8zm98z",
+      "id": "1",
+      "name": "header-8",
+      "bbox": [
+        64,
+        30,
+        210,
+        26
+      ],
+      "geometry": "rect",
+      "text": "SINTAGMA",
+      "textPreview": "SINTAGMA",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SINTAGMA"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SINTAGMA",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#E5E8EB",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SINTAGMA",
+              "fontSize": 15,
+              "color": "#E5E8EB",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hsjyx47a",
+      "id": "2",
+      "name": "page-8",
+      "bbox": [
+        1160,
+        30,
+        56,
+        26
+      ],
+      "geometry": "rect",
+      "text": "08",
+      "textPreview": "08",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "bold": true,
+        "alignment": "right",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "08"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "08",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#E5E8EB",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "08",
+              "fontSize": 14,
+              "color": "#E5E8EB",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wrqhozq5",
+      "id": "3",
+      "name": "header-line-8",
+      "bbox": [
+        64,
+        66,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ju10zepg",
+      "id": "4",
+      "name": "closing-title",
+      "bbox": [
+        64,
+        142,
+        980,
+        132
+      ],
+      "geometry": "rect",
+      "text": "Conversemos sobre la decisión que tu institución necesita tomar.",
+      "textPreview": "Conversemos sobre la decisión que tu institución necesita tomar.",
+      "resolvedFontSize": 48,
+      "resolvedTextStyle": {
+        "fontSize": 48,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Conversemos sobre la decisión que tu"
+          },
+          {
+            "index": 2,
+            "text": "institución necesita tomar."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Conversemos sobre la decisión que tu institución necesita tomar.",
+          "resolvedTextStyle": {
+            "fontSize": 48,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Conversemos sobre la decisión que tu institución necesita tomar.",
+              "fontSize": 48,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/itszq98v",
+      "id": "5",
+      "name": "closing-copy",
+      "bbox": [
+        64,
+        302,
+        760,
+        74
+      ],
+      "geometry": "rect",
+      "text": "Una reunión diagnóstica de 30 minutos permite precisar el problema, evaluar el ajuste y definir el siguiente paso.",
+      "textPreview": "Una reunión diagnóstica de 30 minutos permite precisar el problema, evaluar el ajuste y definir el siguiente paso.",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "fontSize": 22,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Una reunión diagnóstica de 30 minutos permite precisar el problema, evaluar el"
+          },
+          {
+            "index": 2,
+            "text": "ajuste y definir el siguiente paso."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Una reunión diagnóstica de 30 minutos permite precisar el problema, evaluar el ajuste y definir el siguiente paso.",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Una reunión diagnóstica de 30 minutos permite precisar el problema, evaluar el ajuste y definir el siguiente paso.",
+              "fontSize": 22,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5gji1o7m",
+      "id": "6",
+      "name": "closing-rule",
+      "bbox": [
+        64,
+        430,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vahsjq1",
+      "id": "7",
+      "name": "closing-email-label",
+      "bbox": [
+        64,
+        466,
+        180,
+        24
+      ],
+      "geometry": "rect",
+      "text": "CONTACTO",
+      "textPreview": "CONTACTO",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "+mn-lt",
+        "color": "#9DB2C7",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "CONTACTO"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "CONTACTO",
+          "resolvedTextStyle": {
+            "fontSize": 13,
+            "color": "#9DB2C7",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "CONTACTO",
+              "fontSize": 13,
+              "color": "#9DB2C7",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zyxgna9c",
+      "id": "8",
+      "name": "closing-email",
+      "bbox": [
+        64,
+        500,
+        520,
+        46
+      ],
+      "geometry": "rect",
+      "text": "contacto@sintagma.cl",
+      "textPreview": "contacto@sintagma.cl",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "contacto@sintagma.cl"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "contacto@sintagma.cl",
+          "resolvedTextStyle": {
+            "fontSize": 28,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "contacto@sintagma.cl",
+              "fontSize": 28,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxozep8r",
+      "id": "9",
+      "name": "closing-region",
+      "bbox": [
+        740,
+        500,
+        476,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Chile y Latinoamérica",
+      "textPreview": "Chile y Latinoamérica",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "right",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Chile y Latinoamérica"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Chile y Latinoamérica",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "color": "#E5E8EB",
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Chile y Latinoamérica",
+              "fontSize": 21,
+              "color": "#E5E8EB",
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wzudcfad",
+      "id": "10",
+      "name": "footer-8",
+      "bbox": [
+        64,
+        676,
+        640,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Evidencia que orienta. Decisiones que transforman.",
+      "textPreview": "Evidencia que orienta. Decisiones que transforman.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Evidencia que orienta. Decisiones que transforman."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Evidencia que orienta. Decisiones que transforman.",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Evidencia que orienta. Decisiones que transforman.",
+              "fontSize": 12,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

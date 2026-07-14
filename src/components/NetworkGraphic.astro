@@ -1,0 +1,32 @@
+<div class="network-graphic" aria-hidden="true">
+  <svg viewBox="0 0 720 620" role="presentation">
+    <g class="network-lines">
+      <path d="M92 468 308 334 522 468 680 372" />
+      <path d="M92 468 92 204 308 334 308 76 522 204 680 116" />
+      <path d="M308 334 522 204 522 468" />
+      <path d="M92 204 308 76 522 204 680 372" />
+      <path d="M206 536 422 404 636 536" />
+      <path d="M206 536 206 276 422 404 422 144 636 276 636 536" />
+    </g>
+    <g class="network-planes">
+      <path d="m206 276 216 128v132L206 408Z" />
+      <path d="m422 144 214 132v130L422 274Z" />
+    </g>
+    <g class="network-bars">
+      <rect x="320" y="325" width="24" height="120" />
+      <rect x="358" y="350" width="24" height="95" />
+      <rect x="396" y="375" width="24" height="70" />
+      <rect x="434" y="398" width="24" height="47" />
+    </g>
+    <g class="network-nodes">
+      {[[92,468],[92,204],[308,334],[308,76],[522,204],[522,468],[680,372],[680,116],[206,536],[206,276],[422,404],[422,144],[636,276],[636,536]].map(([cx,cy]) => <circle cx={cx} cy={cy} r="5" />)}
+    </g>
+    <g class="dot-field">
+      {Array.from({length: 42}).map((_, index) => {
+        const row = Math.floor(index / 7);
+        const col = index % 7;
+        return <circle cx={228 + col * 14} cy={188 + row * 14} r="1.6" />;
+      })}
+    </g>
+  </svg>
+</div>

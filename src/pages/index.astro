@@ -1,0 +1,77 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import NetworkGraphic from "../components/NetworkGraphic.astro";
+import SectionIntro from "../components/SectionIntro.astro";
+import ServiceRows from "../components/ServiceRows.astro";
+import CaseRows from "../components/CaseRows.astro";
+import { processSteps } from "../data/content";
+---
+
+<BaseLayout title="Sintagma" description="Evidencia para decisiones institucionales. Investigación y analítica, evaluación, monitoreo y participación para Chile y Latinoamérica.">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Datos confiables para decisiones institucionales.</h1>
+        <p>Ayudamos a universidades, programas y organismos de cooperación a ordenar información, medir resultados y convertir evidencia en decisiones.</p>
+        <div class="hero-actions">
+          <a class="button button--light" href="/servicios">Conocer los servicios</a>
+          <a class="button button--outline-light" href="/contacto">Solicitar reunión</a>
+        </div>
+      </div>
+      <NetworkGraphic />
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container principle-grid">
+      <h2>Cómo trabajamos</h2>
+      <div>
+        <p>Combinamos rigor metodológico, investigación aplicada y conocimiento del contexto institucional para generar evidencia útil.</p>
+        <div class="process-grid">
+          {processSteps.map((step) => (
+            <article class="process-step">
+              <span>{step.number}</span>
+              <div><h3>{step.title}</h3><p>{step.text}</p></div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionIntro title="Soluciones para comprender contextos, demostrar resultados y anticipar riesgos." />
+      <ServiceRows />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <SectionIntro title="Experiencia aplicada" text="Casos breves que muestran cómo una mejor arquitectura de evidencia cambia la capacidad de decisión." align="split" />
+      <CaseRows />
+    </div>
+  </section>
+
+  <section class="section section--silver">
+    <div class="container about-band">
+      <div class="founder-mark" aria-hidden="true"><span class="isotipo-crop"></span></div>
+      <div class="about-copy">
+        <h2>Sobre Sintagma</h2>
+        <p class="lead">Sintagma es una consultoría especializada liderada por Álvaro Zapata. Articulamos equipos y especialistas según la naturaleza de cada proyecto.</p>
+        <p>La experiencia combina evaluación, análisis cuantitativo y cualitativo, investigación aplicada, gestión de información y coordinación de equipos para instituciones públicas, universidades y organismos regionales.</p>
+        <a class="button button--text" href="/sobre-sintagma">Conocer la trayectoria</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section--navy">
+    <div class="container cta-band">
+      <h2>Conversemos sobre el problema que necesitas resolver.</h2>
+      <div>
+        <p>Cuéntanos brevemente tu institución, el desafío y el plazo esperado. Te responderemos para coordinar una reunión diagnóstica de 30 minutos.</p>
+        <a class="button button--light" href="/contacto">Solicitar reunión</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

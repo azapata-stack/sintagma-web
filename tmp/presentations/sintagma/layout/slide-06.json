@@ -1,0 +1,1224 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/789f1p",
+    "id": "789f1p",
+    "slide": 6,
+    "layoutId": "6091d91c-dca6-414e-95aa-1cfb3c999490",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "12b05397-ee5e-4016-afbc-5916ee2f4bba",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#05162D",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "+mn-lt"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "6091d91c-dca6-414e-95aa-1cfb3c999490",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "12b05397-ee5e-4016-afbc-5916ee2f4bba",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "12b05397-ee5e-4016-afbc-5916ee2f4bba",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/143axcfq",
+      "id": "1",
+      "name": "header-6",
+      "bbox": [
+        64,
+        30,
+        210,
+        26
+      ],
+      "geometry": "rect",
+      "text": "SINTAGMA",
+      "textPreview": "SINTAGMA",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "SINTAGMA"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "SINTAGMA",
+          "resolvedTextStyle": {
+            "fontSize": 15,
+            "color": "#E5E8EB",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "SINTAGMA",
+              "fontSize": 15,
+              "color": "#E5E8EB",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/e1cb2xgf",
+      "id": "2",
+      "name": "page-6",
+      "bbox": [
+        1160,
+        30,
+        56,
+        26
+      ],
+      "geometry": "rect",
+      "text": "06",
+      "textPreview": "06",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "bold": true,
+        "alignment": "right",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "06"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "06",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#E5E8EB",
+            "bold": true,
+            "alignment": "right"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "06",
+              "fontSize": 14,
+              "color": "#E5E8EB",
+              "bold": true,
+              "alignment": "right"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z2lsv2xk",
+      "id": "3",
+      "name": "header-line-6",
+      "bbox": [
+        64,
+        66,
+        1152,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o7ut8ryh",
+      "id": "4",
+      "name": "title-6",
+      "bbox": [
+        64,
+        95,
+        930,
+        112
+      ],
+      "geometry": "rect",
+      "text": "La experiencia combina escala, trazabilidad y resultados institucionales",
+      "textPreview": "La experiencia combina escala, trazabilidad y resultados institucionales",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "La experiencia combina escala, trazabilidad y"
+          },
+          {
+            "index": 2,
+            "text": "resultados institucionales"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "La experiencia combina escala, trazabilidad y resultados institucionales",
+          "resolvedTextStyle": {
+            "fontSize": 42,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "La experiencia combina escala, trazabilidad y resultados institucionales",
+              "fontSize": 42,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/98na1wf2",
+      "id": "5",
+      "name": "subtitle-6",
+      "bbox": [
+        64,
+        216,
+        940,
+        62
+      ],
+      "geometry": "rect",
+      "text": "Casos anonimizados que muestran el tipo de problemas abordados.",
+      "textPreview": "Casos anonimizados que muestran el tipo de problemas abordados.",
+      "resolvedFontSize": 21,
+      "resolvedTextStyle": {
+        "fontSize": 21,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Casos anonimizados que muestran el tipo de problemas abordados."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Casos anonimizados que muestran el tipo de problemas abordados.",
+          "resolvedTextStyle": {
+            "fontSize": 21,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Casos anonimizados que muestran el tipo de problemas abordados.",
+              "fontSize": 21,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m5cb6hgb",
+      "id": "6",
+      "name": "proof-line-0",
+      "bbox": [
+        64,
+        314,
+        520,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n6lszmxw",
+      "id": "7",
+      "name": "proof-value-0",
+      "bbox": [
+        64,
+        330,
+        520,
+        48
+      ],
+      "geometry": "rect",
+      "text": "Más de 25.000",
+      "textPreview": "Más de 25.000",
+      "resolvedFontSize": 31,
+      "resolvedTextStyle": {
+        "fontSize": 31,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Más de 25.000"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Más de 25.000",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Más de 25.000",
+              "fontSize": 31,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4ba9wnyx",
+      "id": "8",
+      "name": "proof-unit-0",
+      "bbox": [
+        64,
+        382,
+        520,
+        30
+      ],
+      "geometry": "rect",
+      "text": "docentes al año",
+      "textPreview": "docentes al año",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "docentes al año"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "docentes al año",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "docentes al año",
+              "fontSize": 19,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pcjapsfi",
+      "id": "9",
+      "name": "proof-label-0",
+      "bbox": [
+        64,
+        422,
+        520,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Evaluación docente",
+      "textPreview": "Evaluación docente",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#9DB2C7",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Evaluación docente"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Evaluación docente",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#9DB2C7",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Evaluación docente",
+              "fontSize": 14,
+              "color": "#9DB2C7",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/lovi94be",
+      "id": "10",
+      "name": "proof-line-1",
+      "bbox": [
+        644,
+        314,
+        520,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knm1gzut",
+      "id": "11",
+      "name": "proof-value-1",
+      "bbox": [
+        644,
+        330,
+        520,
+        48
+      ],
+      "geometry": "rect",
+      "text": "Más de 800",
+      "textPreview": "Más de 800",
+      "resolvedFontSize": 31,
+      "resolvedTextStyle": {
+        "fontSize": 31,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Más de 800"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Más de 800",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Más de 800",
+              "fontSize": 31,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jmd07ut8",
+      "id": "12",
+      "name": "proof-unit-1",
+      "bbox": [
+        644,
+        382,
+        520,
+        30
+      ],
+      "geometry": "rect",
+      "text": "personas egresadas",
+      "textPreview": "personas egresadas",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "personas egresadas"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "personas egresadas",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "personas egresadas",
+              "fontSize": 19,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yl4zepcn",
+      "id": "13",
+      "name": "proof-label-1",
+      "bbox": [
+        644,
+        422,
+        520,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Programas regionales",
+      "textPreview": "Programas regionales",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#9DB2C7",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Programas regionales"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Programas regionales",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#9DB2C7",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Programas regionales",
+              "fontSize": 14,
+              "color": "#9DB2C7",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tsvid4ba",
+      "id": "14",
+      "name": "proof-line-2",
+      "bbox": [
+        64,
+        464,
+        520,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8rm1kjup",
+      "id": "15",
+      "name": "proof-value-2",
+      "bbox": [
+        64,
+        480,
+        520,
+        48
+      ],
+      "geometry": "rect",
+      "text": "Más de USD 600.000",
+      "textPreview": "Más de USD 600.000",
+      "resolvedFontSize": 31,
+      "resolvedTextStyle": {
+        "fontSize": 31,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Más de USD 600.000"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Más de USD 600.000",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Más de USD 600.000",
+              "fontSize": 31,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7qd0betk",
+      "id": "16",
+      "name": "proof-unit-2",
+      "bbox": [
+        64,
+        532,
+        520,
+        30
+      ],
+      "geometry": "rect",
+      "text": "adjudicados",
+      "textPreview": "adjudicados",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "adjudicados"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "adjudicados",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "adjudicados",
+              "fontSize": 19,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6p4ji9cz",
+      "id": "17",
+      "name": "proof-label-2",
+      "bbox": [
+        64,
+        572,
+        520,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Formulación de proyectos",
+      "textPreview": "Formulación de proyectos",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#9DB2C7",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Formulación de proyectos"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Formulación de proyectos",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#9DB2C7",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Formulación de proyectos",
+              "fontSize": 14,
+              "color": "#9DB2C7",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hgfihobm",
+      "id": "18",
+      "name": "proof-line-3",
+      "bbox": [
+        644,
+        464,
+        520,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#38506B",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gf61oju1",
+      "id": "19",
+      "name": "proof-value-3",
+      "bbox": [
+        644,
+        480,
+        520,
+        48
+      ],
+      "geometry": "rect",
+      "text": "Brechas y oportunidades",
+      "textPreview": "Brechas y oportunidades",
+      "resolvedFontSize": 31,
+      "resolvedTextStyle": {
+        "fontSize": 31,
+        "typeface": "+mn-lt",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Brechas y oportunidades"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Brechas y oportunidades",
+          "resolvedTextStyle": {
+            "fontSize": 31,
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Brechas y oportunidades",
+              "fontSize": 31,
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0zelknix",
+      "id": "20",
+      "name": "proof-unit-3",
+      "bbox": [
+        644,
+        532,
+        520,
+        30
+      ],
+      "geometry": "rect",
+      "text": "identificadas",
+      "textPreview": "identificadas",
+      "resolvedFontSize": 19,
+      "resolvedTextStyle": {
+        "fontSize": 19,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "identificadas"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "identificadas",
+          "resolvedTextStyle": {
+            "fontSize": 19,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "identificadas",
+              "fontSize": 19,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1kn2dsji",
+      "id": "21",
+      "name": "proof-label-3",
+      "bbox": [
+        644,
+        572,
+        520,
+        24
+      ],
+      "geometry": "rect",
+      "text": "Analítica institucional",
+      "textPreview": "Analítica institucional",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "+mn-lt",
+        "color": "#9DB2C7",
+        "bold": true,
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Analítica institucional"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Analítica institucional",
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "color": "#9DB2C7",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Analítica institucional",
+              "fontSize": 14,
+              "color": "#9DB2C7",
+              "bold": true,
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/exw3ix07",
+      "id": "22",
+      "name": "footer-6",
+      "bbox": [
+        64,
+        676,
+        640,
+        18
+      ],
+      "geometry": "rect",
+      "text": "Evidencia que orienta. Decisiones que transforman.",
+      "textPreview": "Evidencia que orienta. Decisiones que transforman.",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "fontSize": 12,
+        "typeface": "+mn-lt",
+        "color": "#E5E8EB",
+        "alignment": "left",
+        "insets": {
+          "top": 4.8,
+          "right": 9.6,
+          "bottom": 4.8,
+          "left": 9.6
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Evidencia que orienta. Decisiones que transforman."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Evidencia que orienta. Decisiones que transforman.",
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "color": "#E5E8EB",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Evidencia que orienta. Decisiones que transforman.",
+              "fontSize": 12,
+              "color": "#E5E8EB",
+              "alignment": "left"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
